@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bella Vista - Fine Dining Experience</title>
+    <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">🍽️ Bella Vista</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#reservations">Reservations</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
+        </div>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">A Culinary Journey Like No Other</h1>
+            <p class="hero-subtitle">Experience the finest flavors crafted with passion and tradition</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" id="reserveTable">Reserve a Table</button>
+                <button class="btn btn-secondary">View Menu</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">↓</div>
+    </section>
+
+    <section id="menu" class="menu">
+        <div class="container">
+            <h2 class="section-title">Our Menu</h2>
+            <div class="menu-tabs">
+                <button class="tab-btn active" data-category="all">All</button>
+                <button class="tab-btn" data-category="appetizers">Appetizers</button>
+                <button class="tab-btn" data-category="mains">Main Courses</button>
+                <button class="tab-btn" data-category="desserts">Desserts</button>
+                <button class="tab-btn" data-category="drinks">Drinks</button>
+            </div>
+            <div class="menu-grid" id="menuGrid">
+                <!-- Menu items will be dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Our Story</h2>
+                    <p>For over three decades, Bella Vista has been serving exceptional cuisine in an elegant atmosphere. Our chefs combine traditional techniques with modern innovation to create unforgettable dining experiences.</p>
+                    <p>We source only the finest ingredients from local farms and international suppliers, ensuring every dish meets our exacting standards of quality and flavor.</p>
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">⭐</div>
+                            <h4>Michelin Star</h4>
+                            <p>Award-winning cuisine</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🌱</div>
+                            <h4>Farm to Table</h4>
+                            <p>Fresh, local ingredients</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">👨‍🍳</div>
+                            <h4>Master Chefs</h4>
+                            <p>World-class culinary team</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <div class="image-placeholder">🍴</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="chef-special">
+        <div class="container">
+            <h2 class="section-title">Chef's Special</h2>
+            <div class="special-card">
+                <div class="special-content">
+                    <span class="special-badge">Today's Special</span>
+                    <h3>Wagyu Beef Tenderloin</h3>
+                    <p>Premium A5 Wagyu beef, perfectly seared and served with truffle mashed potatoes, seasonal vegetables, and a rich red wine reduction. A masterpiece of flavor and presentation.</p>
+                    <div class="special-price">$89</div>
+                    <button class="btn btn-primary">Order Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reservations" class="reservations">
+        <div class="container">
+            <h2 class="section-title">Make a Reservation</h2>
+            <div class="reservation-content">
+                <div class="reservation-info">
+                    <h3>Book Your Table</h3>
+                    <p>Experience fine dining at its best. Reserve your table today and let us create a memorable evening for you.</p>
+                    <div class="hours">
+                        <h4>Opening Hours</h4>
+                        <p>Monday - Thursday: 5:00 PM - 10:00 PM</p>
+                        <p>Friday - Saturday: 5:00 PM - 11:00 PM</p>
+                        <p>Sunday: 4:00 PM - 9:00 PM</p>
+                    </div>
+                </div>
+                <form class="reservation-form" id="reservationForm">
+                    <input type="text" placeholder="Full Name" required>
+                    <input type="email" placeholder="Email Address" required>
+                    <input type="tel" placeholder="Phone Number" required>
+                    <input type="date" required>
+                    <input type="time" required>
+                    <select required>
+                        <option value="">Number of Guests</option>
+                        <option value="1">1 Guest</option>
+                        <option value="2">2 Guests</option>
+                        <option value="3">3 Guests</option>
+                        <option value="4">4 Guests</option>
+                        <option value="5">5+ Guests</option>
+                    </select>
+                    <textarea placeholder="Special Requests (Optional)" rows="4"></textarea>
+                    <button type="submit" class="btn btn-primary">Reserve Now</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Guests Say</h2>
+            <div class="testimonials-slider">
+                <div class="testimonial-card active">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Absolutely exceptional! The food was outstanding, and the service was impeccable. This is fine dining at its finest."</p>
+                    <div class="testimonial-author">- Sarah Mitchell</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"The best restaurant experience I've had in years. Every dish was a work of art, both in presentation and taste."</p>
+                    <div class="testimonial-author">- David Chen</div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                    <p>"Bella Vista exceeded all expectations. The ambiance, the food, the wine selection - everything was perfect."</p>
+                    <div class="testimonial-author">- Emily Rodriguez</div>
+                </div>
+            </div>
+            <div class="slider-controls">
+                <button class="slider-btn" id="prevBtn">←</button>
+                <button class="slider-btn" id="nextBtn">→</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Gourmet Street<br>Food District, FD 12345</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@bellavista.com</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="text" placeholder="Subject" required>
+                    <textarea placeholder="Your Message" rows="6" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Bella Vista</h4>
+                    <p>Fine dining since 1990. Creating memorable culinary experiences.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#menu">Menu</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#reservations">Reservations</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Bella Vista. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="restaurant.js"></script>
+</body>
+</html>
+
+
